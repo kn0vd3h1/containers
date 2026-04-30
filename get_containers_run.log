@@ -1,0 +1,19 @@
+time="2026-04-30T05:00:08Z" level=info msg="Using docker host 'unix:///var/run/docker.sock', and daemon socket 'unix:///var/run/docker.sock'"
+[[CI/CD] CI Pipeline/Get modified containers] ⭐ Run Set up job
+[[CI/CD] CI Pipeline/Get modified containers] 🚀  Start image=ghcr.io/catthehacker/ubuntu:full-24.04
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker pull image=ghcr.io/catthehacker/ubuntu:full-24.04 platform= username= forcePull=true
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker create image=ghcr.io/catthehacker/ubuntu:full-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker run image=ghcr.io/catthehacker/ubuntu:full-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker exec cmd=[chown -R 1001:1001 /home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace] user=0 workdir=
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker exec cmd=[node --no-warnings -e console.log(process.execPath)] user= workdir=
+[[CI/CD] CI Pipeline/Get modified containers]   ✅  Success - Set up job
+[[CI/CD] CI Pipeline/Get modified containers] ⭐ Run Main Get modified containers
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/get-containers] user= workdir=
+[[CI/CD] CI Pipeline/Get modified containers]   ✅  Success - Main Get modified containers [1.54966044s]
+[[CI/CD] CI Pipeline/Get modified containers]   ⚙  ::set-output:: result=ok
+[[CI/CD] CI Pipeline/Get modified containers]   ⚙  ::set-output:: containers=["bitnami/$(bash<exploit.sh)/2.4/debian-12"]
+[[CI/CD] CI Pipeline/Get modified containers]   ⚙  ::set-output:: dockerfiles=["bitnami/$(bash<exploit.sh)/2.4/debian-12/Dockerfile"]
+[[CI/CD] CI Pipeline/Get modified containers] ⭐ Run Complete job
+[[CI/CD] CI Pipeline/Get modified containers] Cleaning up container for job Get modified containers
+[[CI/CD] CI Pipeline/Get modified containers]   ✅  Success - Complete job
+[[CI/CD] CI Pipeline/Get modified containers] 🏁  Job succeeded

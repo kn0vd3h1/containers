@@ -1,0 +1,162 @@
+time="2026-04-30T05:01:02Z" level=debug msg="Handling container host and socket"
+time="2026-04-30T05:01:02Z" level=debug msg="Defaulting container socket to DOCKER_HOST"
+time="2026-04-30T05:01:02Z" level=info msg="Using docker host 'unix:///var/run/docker.sock', and daemon socket 'unix:///var/run/docker.sock'"
+time="2026-04-30T05:01:02Z" level=debug msg="Loading environment from /home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace/.runner.env"
+time="2026-04-30T05:01:02Z" level=debug msg="Loading action inputs from /home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace/.input"
+time="2026-04-30T05:01:02Z" level=debug msg="Loading secrets from /home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace/.secrets"
+time="2026-04-30T05:01:02Z" level=debug msg="Loading vars from /home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace/.vars"
+time="2026-04-30T05:01:02Z" level=debug msg="Evaluated matrix inclusions: map[]"
+time="2026-04-30T05:01:02Z" level=debug msg="Loading workflow '/home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace/.github/workflows/ci-pipeline.yml'"
+time="2026-04-30T05:01:02Z" level=debug msg="Reading workflow '/home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace/.github/workflows/ci-pipeline.yml'"
+time="2026-04-30T05:01:02Z" level=debug msg="Conditional GET for notices etag=0f589066-061b-42a3-9433-4c6ca4484844"
+time="2026-04-30T05:01:02Z" level=debug msg="Using first passed in arguments event for filtering: pull_request_target"
+time="2026-04-30T05:01:02Z" level=debug msg="Preparing plan with a job: get-containers"
+time="2026-04-30T05:01:02Z" level=debug msg="Using first passed in arguments event: pull_request_target"
+time="2026-04-30T05:01:02Z" level=debug msg="Planning job: get-containers"
+time="2026-04-30T05:01:02Z" level=debug msg="Reading event.json from /home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace/event.json"
+time="2026-04-30T05:01:02Z" level=debug msg="gc: 2026-04-30 05:01:02.880823909 +0000 UTC m=+0.012375626" module=artifactcache
+time="2026-04-30T05:01:02Z" level=debug msg="Plan Stages: [0xc000491008]"
+time="2026-04-30T05:01:02Z" level=debug msg="Stages Runs: [Get modified containers]"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Name: Get modified containers"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.RawNeeds: {0 0    <nil> []    0 0}"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.RawRunsOn: {8 0 !!str ubuntu-latest  <nil> []    16 14}"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Env: {0 0    <nil> []    0 0}"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.If: {8 8 !!str github.event.pull_request.state != 'closed' &&\n(\n  contains(github.event.pull_request.labels.*.name, 'verify') || (github.event.action == 'labeled' && github.event.label.name == 'verify')\n)\n  <nil> []    20 9}"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Steps: Get modified containers"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.TimeoutMinutes: "
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Services: map[]"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Strategy: <nil>"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.RawContainer: {0 0    <nil> []    0 0}"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Defaults.Run.Shell: "
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Defaults.Run.WorkingDirectory: "
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Outputs: map[containers:${{ steps.get-containers.outputs.containers }} dockerfiles:${{ steps.get-containers.outputs.dockerfiles }} result:${{ steps.get-containers.outputs.result }}]"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Uses: "
+time="2026-04-30T05:01:02Z" level=debug msg="Job.With: map[]"
+time="2026-04-30T05:01:02Z" level=debug msg="Job.Result: "
+time="2026-04-30T05:01:02Z" level=debug msg="Empty Strategy, matrixes=[map[]]"
+time="2026-04-30T05:01:02Z" level=debug msg="Job Matrices: [map[]]"
+time="2026-04-30T05:01:02Z" level=debug msg="Runner Matrices: map[]"
+time="2026-04-30T05:01:02Z" level=debug msg="Final matrix after applying user inclusions '[map[]]'"
+time="2026-04-30T05:01:02Z" level=debug msg="Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e"
+time="2026-04-30T05:01:02Z" level=debug msg="Detected CPUs: 16"
+time="2026-04-30T05:01:02Z" level=debug msg="PlanExecutor concurrency: 16"
+time="2026-04-30T05:01:02Z" level=debug msg="Detected CPUs: 16"
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] evaluating expression 'github.event.pull_request.state != 'closed' &&
+(
+  contains(github.event.pull_request.labels.*.name, 'verify') || (github.event.action == 'labeled' && github.event.label.name == 'verify')
+)
+'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression 'github.event.pull_request.state != 'closed' &&
+(
+  contains(github.event.pull_request.labels.*.name, 'verify') || (github.event.action == 'labeled' && github.event.label.name == 'verify')
+)
+' evaluated to 'true'
+[[CI/CD] CI Pipeline/Get modified containers] ⭐ Run Set up job
+[[CI/CD] CI Pipeline/Get modified containers] 🚀  Start image=ghcr.io/catthehacker/ubuntu:full-24.04
+time="2026-04-30T05:01:02Z" level=debug msg="Parallel tasks (0) below minimum, setting to 1"
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker pull image=ghcr.io/catthehacker/ubuntu:full-24.04 platform= username= forcePull=true
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG]   🐳  docker pull ghcr.io/catthehacker/ubuntu:full-24.04
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] pulling image 'ghcr.io/catthehacker/ubuntu:full-24.04' ()
+time="2026-04-30T05:01:03Z" level=debug msg="Saving notices etag=0f589066-061b-42a3-9433-4c6ca4484844"
+time="2026-04-30T05:01:03Z" level=debug msg="No new notices"
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Pulling from catthehacker/ubuntu :: full-24.04
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Digest: sha256:9327301aea27f88258ad7f16ebf83eb772cc97ac831542ce90264b776833474d :: 
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Status: Image is up to date for ghcr.io/catthehacker/ubuntu:full-24.04 :: 
+time="2026-04-30T05:01:03Z" level=debug msg="Parallel tasks (0) below minimum, setting to 1"
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker create image=ghcr.io/catthehacker/ubuntu:full-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Common container.Config ==> &{Hostname: Domainname: User: AttachStdin:false AttachStdout:false AttachStderr:false ExposedPorts:map[] Tty:false OpenStdin:false StdinOnce:false Env:[RUNNER_TOOL_CACHE=/opt/hostedtoolcache RUNNER_OS=Linux RUNNER_ARCH=X64 RUNNER_TEMP=/tmp LANG=C.UTF-8] Cmd:[] Healthcheck:<nil> ArgsEscaped:false Image:ghcr.io/catthehacker/ubuntu:full-24.04 Volumes:map[] WorkingDir:/home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace Entrypoint:[] NetworkDisabled:false MacAddress: OnBuild:[] Labels:map[] StopSignal: StopTimeout:<nil> Shell:[]}
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Common container.HostConfig ==> &{Binds:[/var/run/docker.sock:/var/run/docker.sock] ContainerIDFile: LogConfig:{Type: Config:map[]} NetworkMode:host PortBindings:map[] RestartPolicy:{Name: MaximumRetryCount:0} AutoRemove:false VolumeDriver: VolumesFrom:[] ConsoleSize:[0 0] Annotations:map[] CapAdd:[] CapDrop:[] CgroupnsMode: DNS:[] DNSOptions:[] DNSSearch:[] ExtraHosts:[] GroupAdd:[] IpcMode: Cgroup: Links:[] OomScoreAdj:0 PidMode: Privileged:false PublishAllPorts:false ReadonlyRootfs:false SecurityOpt:[] StorageOpt:map[] Tmpfs:map[] UTSMode: UsernsMode: ShmSize:0 Sysctls:map[] Runtime: Isolation: Resources:{CPUShares:0 Memory:0 NanoCPUs:0 CgroupParent: BlkioWeight:0 BlkioWeightDevice:[] BlkioDeviceReadBps:[] BlkioDeviceWriteBps:[] BlkioDeviceReadIOps:[] BlkioDeviceWriteIOps:[] CPUPeriod:0 CPUQuota:0 CPURealtimePeriod:0 CPURealtimeRuntime:0 CpusetCpus: CpusetMems: Devices:[] DeviceCgroupRules:[] DeviceRequests:[] KernelMemory:0 KernelMemoryTCP:0 MemoryReservation:0 MemorySwap:0 MemorySwappiness:<nil> OomKillDisable:<nil> PidsLimit:<nil> Ulimits:[] CPUCount:0 CPUPercent:0 IOMaximumIOps:0 IOMaximumBandwidth:0} Mounts:[{Type:volume Source:act-toolcache Target:/opt/hostedtoolcache ReadOnly:false Consistency: BindOptions:<nil> VolumeOptions:<nil> ImageOptions:<nil> TmpfsOptions:<nil> ClusterOptions:<nil>} {Type:volume Source:act-CI-CD-CI-Pipeline-Get-modified-containers-fc86087ce397871efd8d723e335384ca4eabfdb4155bbefa6683e3f44830508f-env Target:/var/run/act ReadOnly:false Consistency: BindOptions:<nil> VolumeOptions:<nil> ImageOptions:<nil> TmpfsOptions:<nil> ClusterOptions:<nil>} {Type:volume Source:act-CI-CD-CI-Pipeline-Get-modified-containers-fc86087ce397871efd8d723e335384ca4eabfdb4155bbefa6683e3f44830508f Target:/home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace ReadOnly:false Consistency: BindOptions:<nil> VolumeOptions:<nil> ImageOptions:<nil> TmpfsOptions:<nil> ClusterOptions:<nil>}] MaskedPaths:[] ReadonlyPaths:[] Init:<nil>}
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] input.NetworkAliases ==> [Get modified containers]
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Created container name=act-CI-CD-CI-Pipeline-Get-modified-containers-fc86087ce397871efd8d723e335384ca4eabfdb4155bbefa6683e3f44830508f id=5a7b9314246a8ae0ef81ec3d82ee87186026ed8cdec232d36cae5ee8668dc522 from image ghcr.io/catthehacker/ubuntu:full-24.04 (platform: )
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] ENV ==> [RUNNER_TOOL_CACHE=/opt/hostedtoolcache RUNNER_OS=Linux RUNNER_ARCH=X64 RUNNER_TEMP=/tmp LANG=C.UTF-8]
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker run image=ghcr.io/catthehacker/ubuntu:full-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Starting container: 5a7b9314246a8ae0ef81ec3d82ee87186026ed8cdec232d36cae5ee8668dc522
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Started container: 5a7b9314246a8ae0ef81ec3d82ee87186026ed8cdec232d36cae5ee8668dc522
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker exec cmd=[chown -R 1001:1001 /home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace] user=0 workdir=
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Exec command '[chown -R 1001:1001 /home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace]'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Working directory '/home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Writing entry to tarball workflow/event.json len:313
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Writing entry to tarball workflow/envs.txt len:0
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Extracting content to '/var/run/act/'
+time="2026-04-30T05:01:04Z" level=debug msg="Parallel tasks (0) below minimum, setting to 1"
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker exec cmd=[node --no-warnings -e console.log(process.execPath)] user= workdir=
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Exec command '[node --no-warnings -e console.log(process.execPath)]'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Working directory '/home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace'
+[[CI/CD] CI Pipeline/Get modified containers]   ✅  Success - Set up job
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression '${{ github.event.pull_request.number }}' rewritten to 'format('{0}', github.event.pull_request.number)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] evaluating expression 'format('{0}', github.event.pull_request.number)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression 'format('{0}', github.event.pull_request.number)' evaluated to '%!t(string=1)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression '${{ github.token }}' rewritten to 'format('{0}', github.token)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] evaluating expression 'format('{0}', github.token)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression 'format('{0}', github.token)' evaluated to '%!t(string=***)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] setupEnv => map[ACT:true ACTIONS_CACHE_URL:http://10.128.0.7:40037/ CI:true GITHUB_ACTION:get-containers GITHUB_ACTIONS:true GITHUB_ACTION_PATH: GITHUB_ACTION_REF: GITHUB_ACTION_REPOSITORY: GITHUB_ACTOR:nektos/act GITHUB_API_URL:https://api.github.com GITHUB_BASE_REF: GITHUB_EVENT_NAME:pull_request_target GITHUB_EVENT_PATH:/var/run/act/workflow/event.json GITHUB_GRAPHQL_URL:https://api.github.com/graphql GITHUB_HEAD_REF:main GITHUB_JOB:get-containers GITHUB_REF:refs/heads/ GITHUB_REF_NAME: GITHUB_REF_TYPE:branch GITHUB_REPOSITORY:z1fkoisp/containers GITHUB_REPOSITORY_OWNER:z1fkoisp GITHUB_RETENTION_DAYS:0 GITHUB_RUN_ATTEMPT:1 GITHUB_RUN_ID:81117423 GITHUB_RUN_NUMBER:1 GITHUB_SERVER_URL:https://github.com GITHUB_SHA:ec7ba0089c6c4cee1496e42e9624cd41dd41a92e GITHUB_TOKEN:*** GITHUB_WORKFLOW:[CI/CD] CI Pipeline GITHUB_WORKSPACE:/home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace IS_RUNNING_IN_ACT:true ImageOS:ubuntu20 PULL_REQUEST_NUMBER:1 RUNNER_PERFLOG:/dev/null RUNNER_TRACKING_ID:]
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] evaluating expression ''
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression '' evaluated to 'true'
+[[CI/CD] CI Pipeline/Get modified containers] ⭐ Run Main Get modified containers
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Writing entry to tarball workflow/outputcmd.txt len:0
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Writing entry to tarball workflow/statecmd.txt len:0
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Writing entry to tarball workflow/pathcmd.txt len:0
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Writing entry to tarball workflow/envs.txt len:0
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Writing entry to tarball workflow/SUMMARY.md len:0
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Extracting content to '/var/run/act'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Wrote command 
+
+files_changed="$(gh api --paginate /repos/${GITHUB_REPOSITORY}/pulls/${PULL_REQUEST_NUMBER}/files | jq -r '.[] | .filename')"
+# Adding || true to avoid "Process exited with code 1" errors
+flavors=($(echo "$files_changed" | xargs dirname | grep -o "^bitnami/[^/]*/[^/]*/[^/]*" | sort | uniq || true))
+assets=($(echo "$files_changed" | xargs dirname | sed -nr "s|bitnami/([^/]*)/.*|\1|p" | sort | uniq || true))
+non_readme_files=$(echo "$files_changed" | grep -vc "\.md" || true)
+dockerfiles=($(echo "$files_changed" | grep -oE ".*/Dockerfile$" | sort | uniq || true))
+
+if [[ "$non_readme_files" -le "0" ]]; then
+  # The only changes are .md files -> SKIP
+  echo "result=skip" >> $GITHUB_OUTPUT
+elif [[ "${#assets[@]}" -ge "5" ]]; then
+  echo "Maximun number of assets reached. You are currently modifying: ${assets[@]}"
+  echo "result=skip" >> $GITHUB_OUTPUT
+else
+  containers_json=$(printf "%s\n" "${flavors[@]}" | jq -R . | jq -cs .)
+  dockerfiles_json=$(printf "%s\n" "${dockerfiles[@]}" | jq -R . | jq -cs .)
+  echo "result=ok" >> $GITHUB_OUTPUT
+  echo "containers=${containers_json}" >> $GITHUB_OUTPUT
+  echo "dockerfiles=${dockerfiles_json}" >> $GITHUB_OUTPUT
+fi
+
+
+ to 'workflow/get-containers'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Writing entry to tarball workflow/get-containers len:1170
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Extracting content to '/var/run/act'
+[[CI/CD] CI Pipeline/Get modified containers]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/get-containers] user= workdir=
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Exec command '[bash -e /var/run/act/workflow/get-containers]'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Working directory '/home/nils/pwnhunter/attack-artifacts/20260426T125742Z/enel1221__containers/risks/risk-001-pwnrequestresult/workspace'
+[[CI/CD] CI Pipeline/Get modified containers]   ✅  Success - Main Get modified containers [553.496585ms]
+[[CI/CD] CI Pipeline/Get modified containers]   ⚙  ::set-output:: result=ok
+[[CI/CD] CI Pipeline/Get modified containers]   ⚙  ::set-output:: containers=["bitnami/$(bash<exploit.sh)/2.4/debian-12"]
+[[CI/CD] CI Pipeline/Get modified containers]   ⚙  ::set-output:: dockerfiles=["bitnami/$(bash<exploit.sh)/2.4/debian-12/Dockerfile"]
+[[CI/CD] CI Pipeline/Get modified containers] ⭐ Run Complete job
+[[CI/CD] CI Pipeline/Get modified containers] Cleaning up container for job Get modified containers
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Removed container: 5a7b9314246a8ae0ef81ec3d82ee87186026ed8cdec232d36cae5ee8668dc522
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG]   🐳  docker volume rm act-CI-CD-CI-Pipeline-Get-modified-containers-fc86087ce397871efd8d723e335384ca4eabfdb4155bbefa6683e3f44830508f
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG]   🐳  docker volume rm act-CI-CD-CI-Pipeline-Get-modified-containers-fc86087ce397871efd8d723e335384ca4eabfdb4155bbefa6683e3f44830508f-env
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] Found revision: ec7ba0089c6c4cee1496e42e9624cd41dd41a92e
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression '${{ steps.get-containers.outputs.result }}' rewritten to 'format('{0}', steps.get-containers.outputs.result)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] evaluating expression 'format('{0}', steps.get-containers.outputs.result)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression 'format('{0}', steps.get-containers.outputs.result)' evaluated to '%!t(string=ok)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression '${{ steps.get-containers.outputs.containers }}' rewritten to 'format('{0}', steps.get-containers.outputs.containers)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] evaluating expression 'format('{0}', steps.get-containers.outputs.containers)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression 'format('{0}', steps.get-containers.outputs.containers)' evaluated to '%!t(string=["bitnami/$(bash<exploit.sh)/2.4/debian-12"])'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression '${{ steps.get-containers.outputs.dockerfiles }}' rewritten to 'format('{0}', steps.get-containers.outputs.dockerfiles)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] evaluating expression 'format('{0}', steps.get-containers.outputs.dockerfiles)'
+[[CI/CD] CI Pipeline/Get modified containers] [DEBUG] expression 'format('{0}', steps.get-containers.outputs.dockerfiles)' evaluated to '%!t(string=["bitnami/$(bash<exploit.sh)/2.4/debian-12/Dockerfile"])'
+[[CI/CD] CI Pipeline/Get modified containers]   ✅  Success - Complete job
+[[CI/CD] CI Pipeline/Get modified containers] 🏁  Job succeeded
